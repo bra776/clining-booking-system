@@ -1,4 +1,4 @@
--- 
+
 
 DROP DATABASE IF EXISTS clinic_db;
 CREATE DATABASE clinic_db
@@ -115,7 +115,7 @@ CREATE TABLE medications (
   description TEXT
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--
+
 
 CREATE TABLE prescriptions (
   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -247,6 +247,7 @@ INSERT INTO services (code,name,price) VALUES
   ('CONSULT','Consultation',20.00),
   ('XRAY_CHST','Chest X-Ray',50.00),
   ('BLOOD_CBC','Complete Blood Count',30.00);
+
 
 
 
